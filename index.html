@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Ângela Lima | Ortodontia e Ortopedia Funcional em Pontes e Lacerda/MT</title>
+<meta name="description" content="Ortodontia e ortopedia funcional dos maxilares em Pontes e Lacerda/MT. Tratamento com aparelho para crianças e adultos. Agende pelo WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --salmon:#e8a99b; --salmon-l:#f6dcd4; --rose:#c07a6b; --rose-d:#8c4a40; --rose-dd:#6e352e;
+  --gold:#c9a35f; --gold-l:#d8bc7e; --cream:#faf5ef; --cream2:#f3eae0;
+  --ink:#3a2a26; --muted:#7d6a63; --line:#eadcd2; --card:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,'Times New Roman',serif;font-weight:600;line-height:1.12}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--rose-d)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--rose-d);color:#fff;font-weight:800;font-size:16px;padding:15px 26px;border-radius:999px;border:0;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--rose-dd);transform:translateY(-1px)}
+.btn.gold{background:var(--gold);color:#fff}
+.btn.gold:hover{background:#b8934f}
+.btn .wa-ic{width:20px;height:20px;flex:none}
+.micro{font-size:13px;color:var(--muted);margin-top:10px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(250,245,239,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:14px;padding:12px 0}
+.hd-logo{width:46px;height:40px;border-radius:10px;overflow:hidden;flex:none;box-shadow:0 2px 8px rgba(140,74,64,.18);background:var(--cream2)}
+.hd-logo img{width:100%;height:100%;object-fit:cover}
+.hd-name{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:19px;line-height:1.1}
+.hd-name small{display:block;font-family:'Manrope',sans-serif;font-weight:600;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hd .btn{margin-left:auto;padding:11px 20px;font-size:14px}
+/* hero */
+.hero{background:linear-gradient(180deg,#fff 0%,var(--cream) 100%);padding:64px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:52px;margin:14px 0 10px}
+.hero h1 em{font-style:italic;color:var(--rose-d)}
+.hero .sub{font-size:21px;font-weight:800;color:var(--rose-d);line-height:1.35;margin-bottom:12px}
+.hero p.lead{font-size:17px;color:var(--muted);max-width:520px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{font-size:13px;font-weight:700;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;color:var(--rose-d)}
+.pill b{color:var(--rose-d)}
+.brand-tile{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(140,74,64,.22);background:var(--cream2);padding:20px 20px 0}
+.brand-tile img{width:100%;height:auto;border-radius:12px}
+.brand-card{position:static;margin:16px 0 20px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:0 6px 20px rgba(140,74,64,.12)}
+.brand-card .bc-t{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:17px;color:var(--rose-d)}
+.brand-card .bc-s{font-size:13px;color:var(--muted);margin-top:2px}
+.brand-card .bc-s b{color:var(--ink)}
+/* sections */
+section{padding:72px 0}
+.sec-head{max-width:640px;margin-bottom:40px}
+.sec-head h2{font-size:38px;margin:12px 0 10px}
+.sec-head h2 em{font-style:italic;color:var(--rose-d)}
+.sec-head p{color:var(--muted);font-size:17px}
+/* dor */
+.pain{background:#fff}
+.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pain-card{background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:28px 24px}
+.pain-card .n{font-family:'Fraunces',Georgia,serif;font-size:15px;font-weight:700;color:var(--rose-d);letter-spacing:.08em}
+.pain-card h3{font-size:21px;margin:10px 0 8px}
+.pain-card p{font-size:15px;color:var(--muted)}
+/* servicos */
+.serv-list{border-top:1px solid var(--line)}
+.serv-row{display:grid;grid-template-columns:70px 1fr auto;gap:24px;align-items:baseline;padding:26px 8px;border-bottom:1px solid var(--line)}
+.serv-row .num{font-family:'Fraunces',Georgia,serif;font-size:26px;font-weight:700;color:var(--rose)}
+.serv-row h3{font-size:24px}
+.serv-row h3 em{font-style:italic;color:var(--rose-d)}
+.serv-row p{color:var(--muted);font-size:15px;max-width:640px;margin-top:4px}
+.serv-row .tag{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--rose-d);background:var(--salmon-l);border-radius:999px;padding:6px 12px;white-space:nowrap}
+/* sobre */
+.sobre{background:var(--rose-d);color:#fbeeea}
+.sobre .eyebrow{color:var(--gold-l)}
+.sobre h2{color:#fff}
+.sobre h2 em{font-style:italic;color:var(--gold-l)}
+.sobre p{color:#eecfc6}
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.sobre-photo{border-radius:200px 200px 24px 24px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.sobre-photo img{width:100%;height:auto}
+.sobre-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:20px;margin-top:28px}
+.sobre-card .t-name{font-family:'Fraunces',Georgia,serif;font-size:19px;font-weight:700;color:#fff}
+.sobre-card p{font-size:14px;color:#eecfc6;margin-top:8px}
+.quote{margin-top:28px;font-family:'Fraunces',Georgia,serif;font-size:22px;font-style:italic;color:#fff}
+.quote small{display:block;font-family:'Manrope',sans-serif;font-style:normal;font-size:13px;color:#e8b7ab;margin-top:8px}
+/* diferenciais */
+.diff-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.diff-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 22px}
+.diff-card .ic{width:46px;height:46px;border-radius:12px;background:var(--salmon-l);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.diff-card .ic svg{width:24px;height:24px;stroke:var(--rose-d);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.diff-card h3{font-size:19px;margin-bottom:6px}
+.diff-card p{font-size:14px;color:var(--muted)}
+/* passos */
+.steps{background:#fff}
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{border-top:3px solid var(--rose-d);padding-top:18px}
+.step .n{font-family:'Fraunces',Georgia,serif;font-size:30px;font-weight:700;color:var(--rose-d)}
+.step h3{font-size:19px;margin:8px 0 6px}
+.step p{font-size:14px;color:var(--muted)}
+/* contato */
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.form-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:0 16px 40px rgba(140,74,64,.08)}
+.form-card h3{font-size:24px;margin-bottom:6px}
+.form-card p{font-size:14px;color:var(--muted);margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;font-family:inherit;font-size:15px;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fffdfb;color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--rose-d)}
+.field textarea{min-height:96px;resize:vertical}
+.form-card .btn{width:100%;justify-content:center}
+.info-list{display:grid;gap:14px;margin-top:28px}
+.info-item{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.info-item .ic{width:42px;height:42px;flex:none;border-radius:12px;background:var(--salmon-l);display:flex;align-items:center;justify-content:center}
+.info-item .ic svg{width:22px;height:22px;stroke:var(--rose-d);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.info-item b{display:block;font-size:15px}
+.info-item span{font-size:14px;color:var(--muted)}
+/* cta final */
+.cta-final{background:var(--rose-d);color:#fff;text-align:center;padding:80px 0}
+.cta-final h2{font-size:40px;color:#fff}
+.cta-final h2 em{font-style:italic;color:var(--gold-l)}
+.cta-final p{color:#eecfc6;font-size:17px;margin:12px auto 28px;max-width:560px}
+/* footer */
+footer{background:#4a231e;color:#d8a89d;padding:40px 0 28px;font-size:14px}
+.ft-grid{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between}
+.ft-grid b{color:#fff;display:block;margin-bottom:6px}
+.ft-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-top:20px;font-size:13px;color:#b98a7e}
+/* wa float */
+.wa-float{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.28);z-index:60}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@media(max-width:900px){
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr;gap:36px}
+  .hero h1{font-size:40px}
+  .pain-grid,.diff-grid,.steps-grid{grid-template-columns:1fr 1fr}
+  .sec-head h2{font-size:30px}
+  section{padding:56px 0}
+  .hd .btn span{display:none}
+}
+@media(max-width:560px){
+  .pain-grid,.diff-grid,.steps-grid{grid-template-columns:1fr}
+  .hero h1{font-size:34px}
+  .serv-row{grid-template-columns:44px 1fr;gap:12px}
+  .serv-row .tag{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <div class="hd-logo"><img src="logo-angela.svg" alt="Logotipo Dra. Ângela Lima"></div>
+    <div class="hd-name">Dra. Ângela Lima<small>Ortodontia Pontes e Lacerda</small></div>
+    <a class="btn" href="https://wa.me/5565996933157?text=Ol%C3%A1%2C%20Dra.%20%C3%82ngela%2C%20tudo%20bem%3F%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Agendar no WhatsApp</span></a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Ortodontia e Ortopedia Funcional em Pontes e Lacerda/MT</span>
+      <h1>Seu sorriso alinhado em <em>qualquer idade</em>.</h1>
+      <p class="sub">Tratamento com aparelho para crianças e adultos, com ortopedia funcional dos maxilares.</p>
+      <p class="lead">A Dra. Ângela Lima acompanha cada sorriso do começo ao fim, com um plano feito para você e agendamento direto no WhatsApp.</p>
+      <div style="margin-top:28px">
+        <a class="btn" href="https://wa.me/5565996933157?text=Ol%C3%A1%2C%20Dra.%20%C3%82ngela%2C%20tudo%20bem%3F%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg>Agendar uma avaliação</a>
+        <p class="micro">Chame no WhatsApp e agende a sua avaliação. Sem custo para conversar.</p>
+      </div>
+      <div class="pills">
+        <span class="pill"><b>Consultório novo</b> inaugurado em nov/2026</span>
+        <span class="pill"><b>Crianças e adultos</b></span>
+        <span class="pill">Av. Teodomiro Rodrigues de Souza, 1734</span>
+      </div>
+    </div>
+    <div class="brand-tile">
+      <img src="logo-angela.svg" alt="Ângela Lima, Ortodontia e Ortopedia Funcional">
+      <div class="brand-card">
+        <div class="bc-t">Dra. Ângela Maria Lima Rodrigues</div>
+        <div class="bc-s">Ortodontia e Ortopedia Funcional dos Maxilares · <b>Pontes e Lacerda/MT</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOR -->
+<section class="pain">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Quando o sorriso pede atenção</span>
+      <h2>Um sorriso desalinhado <em>muda tudo</em></h2>
+      <p>Comer, falar, sorrir em uma foto. Quando os dentes não estão alinhados, a rotina inteira sente.</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <span class="n">01</span>
+        <h3>Dentes tortos ou apinhados</h3>
+        <p>Dentes encavalados atrapalham a limpeza, a mastigação e a vontade de sorrir nas fotos.</p>
+      </div>
+      <div class="pain-card">
+        <span class="n">02</span>
+        <h3>Mordida desalinhada</h3>
+        <p>Quando a mordida não fecha direito, comer e falar ficam desconfortáveis no dia a dia.</p>
+      </div>
+      <div class="pain-card">
+        <span class="n">03</span>
+        <h3>Vergonha de sorrir</h3>
+        <p>Esconder o sorriso em fotos, no trabalho e nos encontros cansa. E tem solução em qualquer idade.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICOS -->
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">O que o consultório faz</span>
+      <h2>Cuidado completo, <em>da criança ao adulto</em></h2>
+      <p>Quatro frentes de cuidado no mesmo endereço, no Centro de Pontes e Lacerda, com a mesma profissional acompanhando você.</p>
+    </div>
+    <div class="serv-list">
+      <div class="serv-row">
+        <span class="num">01</span>
+        <div><h3>Aparelho para crianças</h3><p>O acompanhamento ortodôntico desde cedo, com aparelhos e orientação para cada fase do crescimento.</p></div>
+        <span class="tag">Infantil</span>
+      </div>
+      <div class="serv-row">
+        <span class="num">02</span>
+        <div><h3>Aparelho para adultos</h3><p>Nunca é tarde para alinhar o sorriso, com um plano feito para a sua rotina.</p></div>
+        <span class="tag">Adulto</span>
+      </div>
+      <div class="serv-row">
+        <span class="num">03</span>
+        <div><h3>Ortopedia Funcional dos Maxilares</h3><p>O tratamento que acompanha o desenvolvimento e o equilíbrio da mordida.</p></div>
+        <span class="tag">Funcional</span>
+      </div>
+      <div class="serv-row">
+        <span class="num">04</span>
+        <div><h3>Avaliação e acompanhamento</h3><p>A primeira avaliação, o plano de tratamento e o acompanhamento em cada retorno.</p></div>
+        <span class="tag">Cuidado</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-photo"><img src="foto-angela.svg" alt="Dra. Ângela Maria Lima Rodrigues, ortodontista em Pontes e Lacerda/MT"></div>
+    <div>
+      <span class="eyebrow">Sobre a Dra. Ângela Lima</span>
+      <h2>Um consultório novo, <em>feito para receber você</em></h2>
+      <p>O consultório da Dra. Ângela Lima foi inaugurado em novembro de 2026, no Centro de Pontes e Lacerda. Um espaço novo, pensado para receber crianças e adultos com calma, atenção e um plano de tratamento feito para cada sorriso.</p>
+      <div class="sobre-card">
+        <div class="t-name">Dra. Ângela Maria Lima Rodrigues</div>
+        <p>Ortodontia e Ortopedia Funcional dos Maxilares. Tratamento com aparelho para crianças e adultos.</p>
+      </div>
+      <p class="quote">“Tratamento com aparelho para crianças e adultos.”<small>Dra. Ângela Lima, Pontes e Lacerda/MT</small></p>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Por que aqui</span>
+      <h2>Um consultório <em>para voltar sempre</em></h2>
+    </div>
+    <div class="diff-grid">
+      <div class="diff-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
+        <h3>Consultório novo</h3>
+        <p>Inaugurado em novembro de 2026, no Centro de Pontes e Lacerda, fácil de chegar.</p>
+      </div>
+      <div class="diff-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>Crianças e adultos</h3>
+        <p>O mesmo cuidado para toda a família, do primeiro aparelho à manutenção.</p>
+      </div>
+      <div class="diff-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+        <h3>Agendamento no WhatsApp</h3>
+        <p>Chame, conte o que você precisa e agende, sem ligação e sem espera.</p>
+      </div>
+      <div class="diff-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Acompanhamento de perto</h3>
+        <p>Cada retorno com a mesma profissional, acompanhando o seu tratamento.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="steps">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Agendar é <em>simples</em></h2>
+    </div>
+    <div class="steps-grid">
+      <div class="step"><div class="n">1</div><h3>Chame no WhatsApp</h3><p>Toque no botão e fale direto com o consultório.</p></div>
+      <div class="step"><div class="n">2</div><h3>Conte o que você precisa</h3><p>Aparelho para você ou para o seu filho. Você conta e a doutora orienta.</p></div>
+      <div class="step"><div class="n">3</div><h3>Agende a avaliação</h3><p>Escolha o melhor dia e horário para você.</p></div>
+      <div class="step"><div class="n">4</div><h3>Comece o tratamento</h3><p>Na consulta, você recebe o plano e os próximos passos.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <span class="eyebrow">Contato</span>
+      <h2 class="serif" style="font-size:38px;margin:12px 0 10px">Agende a sua <em style="color:var(--rose-d)">avaliação</em></h2>
+      <p style="color:var(--muted);font-size:17px">Preencha o formulário e a sua mensagem já chega pronta no WhatsApp do consultório.</p>
+      <div class="info-list">
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><b>Endereço</b><span>Av. Teodomiro Rodrigues de Souza, 1734, Centro, Pontes e Lacerda/MT, 78250-000</span></div>
+        </div>
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+          <div><b>Horário</b><span>09:00 às 18:00</span></div>
+        </div>
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+          <div><b>WhatsApp</b><span><a href="https://wa.me/5565996933157" target="_blank" rel="noopener">(65) 99693-3157</a></span></div>
+        </div>
+        <div class="info-item">
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="var(--rose-d)"/></svg></div>
+          <div><b>Instagram</b><span><a href="https://www.instagram.com/draangelalima_" target="_blank" rel="noopener">@draangelalima_</a></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="form-card">
+      <h3>Fale com o consultório</h3>
+      <p>Preencha e toque em enviar. A mensagem abre no seu WhatsApp, pronta para enviar.</p>
+      <form id="waForm">
+        <div class="field">
+          <label for="f-nome">Seu nome</label>
+          <input id="f-nome" type="text" placeholder="Como você se chama?" required>
+        </div>
+        <div class="field">
+          <label for="f-servico">O que você precisa?</label>
+          <select id="f-servico">
+            <option>Aparelho para criança</option>
+            <option>Aparelho para adulto</option>
+            <option>Ortopedia Funcional dos Maxilares</option>
+            <option>Avaliação ortodôntica</option>
+            <option>Outro assunto</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Mensagem</label>
+          <textarea id="f-msg" placeholder="Conte um pouco do que você está procurando."></textarea>
+        </div>
+        <button class="btn" type="submit"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg>Enviar no WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div class="wrap">
+    <h2>Pronto para começar <em>o seu tratamento?</em></h2>
+    <p>Chame no WhatsApp e agende a sua avaliação no Centro de Pontes e Lacerda. O primeiro passo é uma conversa.</p>
+    <a class="btn gold" href="https://wa.me/5565996933157?text=Ol%C3%A1%2C%20Dra.%20%C3%82ngela%2C%20tudo%20bem%3F%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg>Agendar no WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div>
+        <b>Dra. Ângela Maria Lima Rodrigues · Ortodontia</b>
+        Ortodontia e Ortopedia Funcional dos Maxilares
+      </div>
+      <div>
+        <b>Endereço</b>
+        Av. Teodomiro Rodrigues de Souza, 1734, Centro, Pontes e Lacerda/MT, 78250-000
+      </div>
+      <div>
+        <b>Contato</b>
+        WhatsApp (65) 99693-3157 · 09:00 às 18:00<br>
+        Instagram: @draangelalima_
+      </div>
+    </div>
+    <div class="ft-bottom">© 2026 Dra. Ângela Lima Ortodontia, Pontes e Lacerda/MT. <a href="https://wa.me/5565996933157" target="_blank" rel="noopener">Agende pelo WhatsApp</a>.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5565996933157?text=Ol%C3%A1%2C%20Dra.%20%C3%82ngela%2C%20tudo%20bem%3F%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg></a>
+
+<script>
+document.getElementById('waForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var nome = document.getElementById('f-nome').value.trim();
+  var servico = document.getElementById('f-servico').value;
+  var msg = document.getElementById('f-msg').value.trim();
+  var texto = 'Olá, Dra. Ângela, tudo bem? Meu nome é ' + nome + '. Quero agendar uma avaliação de ' + servico + '.';
+  if (msg) { texto += ' ' + msg; }
+  window.open('https://wa.me/5565996933157?text=' + encodeURIComponent(texto), '_blank');
+});
+</script>
+</body>
+</html>
